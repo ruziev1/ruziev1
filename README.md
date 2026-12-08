@@ -92,8 +92,8 @@ I work with networks, Linux and Windows servers, and security monitoring. I like
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ruziev1&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruziev1&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruziev1&theme=tokyonight" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ruziev1&theme=tokyonight" />
 </p>
 
 <p align="center">
